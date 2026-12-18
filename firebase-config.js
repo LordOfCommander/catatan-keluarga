@@ -2,12 +2,12 @@
 // Nilainya ada di Firebase Console > Project settings > General > Your apps > Web app > Config.
 export default {
   firebase: {
-    apiKey: "TEMPEL_API_KEY_DI_SINI",
-    authDomain: "NAMA-PROYEK.firebaseapp.com",
-    projectId: "NAMA-PROYEK",
-    storageBucket: "NAMA-PROYEK.appspot.com",
-    messagingSenderId: "000000000000",
-    appId: "1:000000000000:web:0000000000000000"
+    apiKey: "AIzaSyA7fxyfrdMD5Knbb-7mfUZ9dbG-sdZAmJs",
+    authDomain: "catatan-keluarga-ce14f.firebaseapp.com",
+    projectId: "catatan-keluarga-ce14f",
+    storageBucket: "catatan-keluarga-ce14f.firebasestorage.app",
+    messagingSenderId: "444844177988",
+    appId: "1:444844177988:web:c0d5360761061d775f9a11"
   },
 
   // Username "mama" login sebagai mama@keluarga.example.com
